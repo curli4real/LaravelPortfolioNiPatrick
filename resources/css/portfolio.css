@@ -1,0 +1,139 @@
+/* Lean Sprite Color Palette */
+:root {
+  --primary-color: #00796b; /* Teal, clean and professional */
+  --secondary-color: #4db6ac; /* Lighter teal for accents */
+  --accent-color: #ffb74d; /* Soft orange for highlights and buttons */
+  --text-dark: #263238; /* Dark blue-gray for body text */
+  --text-light: #f5f5f5; /* Off-white for contrast */
+  --bg-light: #ffffff; /* Clean white background */
+  --bg-dark: #37474f; /* Darker blue-gray for footers or special sections */
+}
+
+/* Global Styles */
+html {
+  scroll-behavior: smooth;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  color: var(--text-dark);
+  background-color: var(--bg-light);
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Hero Section */
+.hero-section {
+  background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+  color: var(--text-light);
+  padding: 120px 0;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Profile Image */
+.profile-img {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  border: 8px solid var(--text-light);
+  margin-bottom: 30px;
+  object-fit: cover;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  transform: scale(1);
+  transition: transform 0.3s ease-in-out;
+}
+
+.profile-img:hover {
+  transform: scale(1.05);
+}
+
+/* General Sections */
+.section {
+  padding: 80px 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 50px;
+  color: var(--primary-color);
+  font-weight: 700;
+  font-size: 2.8rem;
+  position: relative;
+  display: inline-block;
+}
+
+.section-title::after {
+  content: '';
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 70px;
+  height: 4px;
+  background-color: var(--accent-color);
+  border-radius: 2px;
+}
+
+/* Skill Tags */
+.skill-tag {
+  background-color: var(--secondary-color);
+  color: var(--text-light);
+  padding: 10px 20px;
+  border-radius: 25px;
+  margin: 8px;
+  display: inline-block;
+  font-size: 0.95rem;
+  font-weight: 500;
+  transition: all 0.3s ease-in-out;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+}
+
+.skill-tag:hover {
+  background-color: var(--primary-color);
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Project Cards */
+.project-card {
+  transition: transform 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94), box-shadow 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  margin-bottom: 40px;
+  overflow: hidden;
+  background-color: var(--bg-light);
+}
+
+.project-card:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+}
+
+/* Call-to-Action Buttons */
+.cta-button, .btn-primary {
+  display: inline-block;
+  padding: 14px 30px;
+  background-color: var(--accent-color);
+  color: var(--bg-light);
+  text-decoration: none;
+  border-radius: 50px;
+  font-weight: 600;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+  border: none;
+  font-size: 1rem;
+}
+
+.cta-button:hover, .btn-primary:hover {
+  background-color: #f7a93b;
+  transform: translateY(-2px);
+}
