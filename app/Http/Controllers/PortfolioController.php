@@ -28,6 +28,22 @@ class PortfolioController extends Controller
         return view('portfolio.index', compact('projects', 'profile'));
     }
 
+    public function about()
+    {
+        $profile = [
+            'name' => 'Patrick Barnaja',
+            'title' => 'Back-end Web Developer',
+            'email' => 'pbarnaja@gmail.com',
+            'phone' => '+639074562134',
+            'location' => 'Manila, Philippines',
+            'bio' => 'Passionate web developer focused on building reliable backend systems with Laravel and clean APIs.',
+            'profile_image' => '/images/patrick.jpg',
+            'skills' => ['Laravel', 'PHP', 'JavaScript', 'HTML5', 'CSS3'],
+        ];
+
+        return view('portfolio.about', compact('profile'));
+    }
+
     public function projects()
     {
         $projects = Project::orderBy('published_at', 'desc')->paginate(9);

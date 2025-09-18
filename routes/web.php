@@ -6,7 +6,7 @@ use App\Http\Controllers\PortfolioController;
 // Homepage → Portfolio index
 Route::get('/', [PortfolioController::class, 'index'])->name('home');
 
-// About page (kung meron ka talagang blade view na "about.blade.php")
+// About page
 Route::get('/about', [PortfolioController::class, 'about'])->name('portfolio.about');
 
 // Projects list

@@ -24,9 +24,23 @@
   <nav class="bg-purple-950/60 backdrop-blur border-b border-purple-800 shadow-sm">
     <div class="container mx-auto px-4 py-3 flex justify-between items-center">
       <a href="{{ route('home') }}" class="font-bold text-xl text-purple-200">{{ config('app.name','My Portfolio') }}</a>
-      <div class="space-x-4">
-        <a href="{{ route('portfolio.projects') }}" class="text-purple-300 hover:text-purple-100">Projects</a>
-        <a href="{{ route('contact.form') }}" class="text-purple-300 hover:text-purple-100">Contact</a>
+      <div class="space-x-6 flex">
+        <a href="{{ route('home') }}" 
+           class="{{ request()->routeIs('home') ? 'text-yellow-300 font-semibold' : 'text-purple-300 hover:text-purple-100' }}">
+           Home
+        </a>
+        <a href="{{ route('portfolio.about') }}" 
+           class="{{ request()->routeIs('portfolio.about') ? 'text-yellow-300 font-semibold' : 'text-purple-300 hover:text-purple-100' }}">
+           About
+        </a>
+        <a href="{{ route('portfolio.projects') }}" 
+           class="{{ request()->routeIs('portfolio.projects') ? 'text-yellow-300 font-semibold' : 'text-purple-300 hover:text-purple-100' }}">
+           Projects
+        </a>
+        <a href="{{ route('contact.form') }}" 
+           class="{{ request()->routeIs('contact.form') ? 'text-yellow-300 font-semibold' : 'text-purple-300 hover:text-purple-100' }}">
+           Contact
+        </a>
       </div>
     </div>
   </nav>
